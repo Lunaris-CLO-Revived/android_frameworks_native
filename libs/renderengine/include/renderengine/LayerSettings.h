@@ -201,6 +201,9 @@ struct LayerSettings {
 
     bool lutSourceIsHwc = false;
 // QTI_END: 2025-12-24: Display: [Lut] Bypass eotf when using hwc lut
+#ifdef MTK_IN_DISPLAY_FINGERPRINT
+    bool enableDither = false;
+#endif
 };
 
 // Keep in sync with custom comparison function in
